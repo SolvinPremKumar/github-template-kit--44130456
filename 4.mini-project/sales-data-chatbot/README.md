@@ -8,6 +8,8 @@ The Sales Data Q&A Chatbot simplifies sales data analysis by allowing users to a
 
 Users can upload a CSV file and ask questions about revenue, orders, product categories, regions, salespersons, and sales performance.
 
+**Live Application:** [Open Sales Data Q&A Chatbot](https://app-template-kit--44130456-rujjwl29ve5dskgfeltivb.streamlit.app/)
+
 ## ✨ Features
 
 - Upload and preview sales transaction CSV files.
@@ -35,27 +37,25 @@ Users can upload a CSV file and ask questions about revenue, orders, product cat
 ## 📁 Project Structure
 
 ```text
-sales-data-chatbot/
-│
-├── data/
-│   └── sales_transactions.csv
-│
-├── prompts/
-│   ├── query_plan.txt
-│   ├── answer_explanation.txt
-│   └── follow_up_questions.txt
-│
-├── app.py
-├── requirements.txt
-├── .env.example
-├── .gitignore
-├── README.md
-└── test-log.md
+4.mini-project/
+└── sales-data-chatbot/
+    ├── data/
+    │   └── sales_transactions.csv
+    ├── prompts/
+    │   ├── query_plan.txt
+    │   ├── answer_explanation.txt
+    │   └── follow_up_questions.txt
+    ├── app.py
+    ├── requirements.txt
+    ├── .env.example
+    ├── .gitignore
+    ├── README.md
+    └── test-log.md
 ```
 
 ## 📊 Dataset Description
 
-The project uses a sample sales transaction dataset containing 300 records.
+The project uses a sample synthetic sales transaction dataset containing 300 records.
 
 The dataset includes:
 
@@ -78,8 +78,8 @@ The sample dataset contains sales information across four regions: North, South,
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd sales-data-chatbot
+git clone https://github.com/SolvinPremKumar/github-template-kit--44130456.git
+cd github-template-kit--44130456/4.mini-project/sales-data-chatbot
 ```
 
 ### 2. Create a virtual environment
@@ -102,7 +102,7 @@ pip install -r requirements.txt
 
 ### 4. Configure the Groq API key
 
-Create a `.env` file in the project root.
+Create a `.env` file in the project directory.
 
 ```env
 GROQ_API_KEY=your_groq_api_key
@@ -150,7 +150,7 @@ Generates two relevant follow-up questions using the available dataset columns.
 
 ## 🧪 Testing and Results
 
-The chatbot has been tested with the following examples:
+The chatbot was tested with multiple questions using the sample dataset.
 
 | Test | Question | Result |
 |---|---|---|
@@ -165,7 +165,19 @@ The chatbot has been tested with the following examples:
 | 9 | Revenue for January 2026 | No matching records |
 | 10 | Highest revenue category | Passed |
 
-The results were cross-checked against independent Pandas calculations.
+The results were cross-checked against independent Pandas calculations. Five calculations were manually verified and matched.
+
+### Live Deployment Testing
+
+The deployed Streamlit application was tested successfully using natural-language questions, including:
+
+- What is the total revenue?
+- Show me the revenue by region.
+- Who are the top 3 salespeople by revenue?
+- Which product category generated the highest revenue?
+- What is the revenue in March 2025?
+
+The live application returned correct answers for the questions tested.
 
 ### Prompt Improvement
 
@@ -195,16 +207,22 @@ All three values matched the independent Pandas calculations.
 
 ## ☁️ Deployment
 
-The application can be deployed using Streamlit Community Cloud.
+The application is deployed using **Streamlit Community Cloud**.
 
-1. Push the project to GitHub.
-2. Open Streamlit Community Cloud.
-3. Connect your GitHub repository.
-4. Select `app.py` as the main application file.
-5. Configure `GROQ_API_KEY` and `GROQ_MODEL` in the app's Secrets settings.
-6. Deploy the application.
+Deployment details:
 
-**Live Application:** Add your deployed Streamlit URL here.
+- **GitHub Repository:** [github-template-kit--44130456](https://github.com/SolvinPremKumar/github-template-kit--44130456)
+- **Branch:** `main`
+- **Main application file:** `4.mini-project/sales-data-chatbot/app.py`
+- **LLM Provider:** Groq
+- **Model:** `openai/gpt-oss-120b`
+- **Deployment Platform:** Streamlit Community Cloud
+
+The Groq API key is configured securely through the Streamlit application Secrets settings and is not stored in the GitHub repository.
+
+### 🌐 Live Application
+
+[Launch Sales Data Q&A Chatbot](https://app-template-kit--44130456-rujjwl29ve5dskgfeltivb.streamlit.app/)
 
 ## 👨‍💻 Project Information
 
