@@ -49,6 +49,7 @@ This repository includes practical evidence of my learning and use of Generative
 2. **[AI-Assisted Coding and Debugging](4.mini-project/sales-data-chatbot/AI-CODING-WORK-SAMPLES.md)** – Examples of AI-assisted development, debugging, and problem-solving.
 3. **[AI-Powered Productivity Examples](4.mini-project/sales-data-chatbot/PRODUCTIVITY-WORK-SAMPLES.md)** – Project summary, professional email sample, and presentation outline.
 4. **[Personal Learning Reflection](4.mini-project/sales-data-chatbot/REFLECTION.md)** – My learning journey, challenges, key takeaways, and future improvements.
+5. **[Live Chatbot Testing Evidence](4.mini-project/sales-data-chatbot/TESTING-EVIDENCE.md)** – Five functional test cases with actual results from the deployed Streamlit application.
 
 These documents demonstrate my practical learning and application of Generative AI throughout the project.
 ## 🎓 Learning Goals
