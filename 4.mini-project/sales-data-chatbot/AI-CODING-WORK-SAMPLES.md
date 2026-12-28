@@ -73,7 +73,7 @@ Prevent invalid CSV data from breaking the application.
 
 ### 5. Testing and Verification
 
-The project was tested locally and through its deployed Streamlit application.
+The application was tested locally, and the deployed Streamlit application was opened successfully. The live AI response was not independently confirmed during the review.
 
 Verified functionality:
 
