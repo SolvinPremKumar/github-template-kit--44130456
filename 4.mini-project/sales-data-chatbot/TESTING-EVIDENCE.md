@@ -123,3 +123,24 @@ Five functional test cases were performed using the deployed Streamlit applicati
 The live testing demonstrated that the deployed Sales Data Q&A Chatbot could process the selected natural-language questions, display calculated results, generate explanations, and provide relevant follow-up questions.
 
 The testing provided practical evidence of the integration of Groq API, structured query planning, Pandas calculations, and Streamlit application development.
+## 5. Screenshots of Live Application Testing
+
+The following screenshots provide visual evidence of the five functional test cases performed using the deployed application.
+
+### Test 1 – Total Revenue
+![Total revenue test](screenshots/01-total-revenue.png)
+
+### Test 2 – Revenue by Region
+![Revenue by region test](screenshots/02-revenue-by-region.png)
+
+### Test 3 – Top 3 Salespeople
+![Top 3 salespeople test](screenshots/03-top-salespeople.png)
+
+### Test 4 – Highest Revenue Product Category
+![Highest revenue product category test](screenshots/04-top-product-category.png)
+
+### Test 5 – March 2025 Revenue
+![March 2025 revenue test](screenshots/05-march-2025-revenue.png)
+
+### GitHub Portfolio Evidence
+![GitHub portfolio README](screenshots/06-github-portfolio.png)
