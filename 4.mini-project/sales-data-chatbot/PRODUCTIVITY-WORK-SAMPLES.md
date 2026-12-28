@@ -52,6 +52,8 @@ To develop an AI-powered chatbot that allows users to interact with sales data u
 
 The project demonstrates how Large Language Models can be integrated with Python data analysis tools to make sales data exploration easier through natural-language interaction.
 
+The chatbot's core functionality, including natural-language query handling, Pandas calculations, AI-generated explanations, and follow-up question generation, was verified during local testing. The application was also deployed using Streamlit Community Cloud, and the deployed application link was accessible during review.
+
 The application is deployed using Streamlit Community Cloud.
 
 **Live Application:**  
