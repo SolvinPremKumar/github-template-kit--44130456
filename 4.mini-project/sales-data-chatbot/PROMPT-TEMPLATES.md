@@ -55,7 +55,7 @@ Return the result in JSON.
 
 ### After - Improved prompt
 
-
+```text
 You are an accurate query planner for a sales data chatbot.
 
 Convert the user's natural-language question into a structured JSON query plan.
@@ -127,6 +127,7 @@ QUERY RULES:
 - Use null for unspecified values.
 - sort_order must be asc or desc.
 - Return valid JSON only.
+```
 ### Improvements
 
 - Defined the chatbot's role clearly.
