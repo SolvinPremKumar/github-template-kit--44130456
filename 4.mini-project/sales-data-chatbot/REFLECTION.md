@@ -100,6 +100,8 @@ I inspected application code, checked project documentation, verified Git change
 
 I also learned that a successful deployment does not automatically mean every application feature works correctly.
 
+During local testing, I verified the chatbot's natural-language query handling, Pandas calculations, AI-generated explanations, and follow-up question generation. During the review, the deployed application was accessible, but its live AI response was not independently confirmed.
+
 Further testing of AI-generated responses, query validation, calculations, and follow-up questions is important to ensure reliable application behaviour.
 
 ### 8. GitHub and Deployment Experience
