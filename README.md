@@ -1,44 +1,68 @@
-# 🚀 4.mini-project
+# 🚀 Mini Projects & Generative AI Portfolio
 
-Welcome to my Mini Projects Repository!
+**Name:** Solvin Prem Kumar  
+**Course:** B.E. Electronics and Communication Engineering (ECE)  
+**Institution:** Sathyabama Institute of Science and Technology
 
-This repository contains the practical projects I develop while learning programming, software development, and emerging technologies.
+Welcome to my portfolio! This repository showcases my practical projects, Generative AI experiments, coding work and learning journey.
+
+## 🎯 About Me
+
+I am an ECE student interested in software development, programming, artificial intelligence and emerging technologies. I enjoy learning by building practical projects and solving real-world problems.
+
+## 🛠️ Skills Learned
+
+- **Programming:** Python fundamentals and problem-solving.
+- **Data Analysis:** Pandas, CSV processing and data manipulation.
+- **Web Applications:** Streamlit application development.
+- **Generative AI:** Prompt engineering and LLM integration.
+- **AI Development:** Using Groq API to build AI-powered applications.
+- **Version Control:** Git and GitHub.
+- **Documentation:** README writing and technical documentation.
+- **Deployment:** Deploying applications using Streamlit Community Cloud.
 
 ## 📂 Projects
 
 ### 1. Sales Data Q&A Chatbot
 
-An AI-powered chatbot that allows users to ask questions about sales transaction data in natural language.
+An AI-powered chatbot that allows users to ask questions about sales transaction data using natural language.
 
-**Technologies:** Python, Streamlit, Pandas, Groq API
+**Technologies:** Python, Streamlit, Pandas, Groq API.
 
-**Features:**
-- Upload and analyze sales CSV files.
+- Upload and analyse sales CSV files.
 - Ask questions about sales data in plain English.
-- Calculate revenue, units sold, and sales performance.
+- Calculate revenue, units sold and sales performance.
 - Generate rankings and summaries.
-- Use Pandas for accurate calculations.
+- Use Pandas for accurate numerical calculations.
 
-**Live Application:** [Sales Data Q&A Chatbot](https://app-template-kit--44130456-rujjwl29ve5dskgfeltivb.streamlit.app/)
+**Live Application:** [Open Sales Data Q&A Chatbot](https://app-template-kit--44130456-rujjwl29ve5dskgfeltivb.streamlit.app/)
 
-**Project Documentation:** [View README](4.mini-project/sales-data-chatbot/README.md)
+**Source Code:** [View Project](4.mini-project/sales-data-chatbot/)
 
-**Source Code:** [View Project Folder](4.mini-project/sales-data-chatbot/)
+**Documentation:** [Project README](4.mini-project/sales-data-chatbot/README.md)
 
-## 🛠️ Technologies
+## 🤖 Generative AI Portfolio Evidence
 
-- Python
-- Git and GitHub
-- Artificial Intelligence
-- Data Analytics
-- Streamlit
+This repository also includes evidence of my learning and practical use of Generative AI:
 
-## 🎯 Purpose
+- Prompt engineering experiments.
+- Before-and-after prompt comparisons.
+- AI-assisted coding and debugging.
+- AI-powered productivity examples.
+- Personal learning reflection.
 
-The purpose of this repository is to build practical projects, improve problem-solving skills, and gain hands-on experience in software development.
+More evidence and projects will be added as I continue developing my skills.
 
-More projects will be added as I continue learning and building.
+## 🎓 Learning Goals
 
----
+- Improve Python and programming skills.
+- Develop practical software applications.
+- Explore Generative AI and prompt engineering.
+- Build useful AI-powered tools.
+- Strengthen problem-solving and debugging abilities.
+
+## 👨‍💻 About This Repository
+
+This repository represents my continuous learning journey in software development and Generative AI.
 
 **Created by Solvin Prem Kumar**
