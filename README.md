@@ -43,16 +43,14 @@ An AI-powered chatbot that allows users to ask questions about sales transaction
 
 ## 🤖 Generative AI Portfolio Evidence
 
-This repository also includes evidence of my learning and practical use of Generative AI:
+This repository includes practical evidence of my learning and use of Generative AI:
 
-- Prompt engineering experiments.
-- Before-and-after prompt comparisons.
-- AI-assisted coding and debugging.
-- AI-powered productivity examples.
-- Personal learning reflection.
+1. **[Prompt Engineering Experiments](4.mini-project/sales-data-chatbot/PROMPT-TEMPLATES.md)** – Five prompt examples, before-and-after comparisons, and self-assessment scores.
+2. **[AI-Assisted Coding and Debugging](4.mini-project/sales-data-chatbot/AI-CODING-WORK-SAMPLES.md)** – Examples of AI-assisted development, debugging, and problem-solving.
+3. **[AI-Powered Productivity Examples](4.mini-project/sales-data-chatbot/PRODUCTIVITY-WORK-SAMPLES.md)** – Project summary, professional email sample, and presentation outline.
+4. **[Personal Learning Reflection](4.mini-project/sales-data-chatbot/REFLECTION.md)** – My learning journey, challenges, key takeaways, and future improvements.
 
-More evidence and projects will be added as I continue developing my skills.
-
+These documents demonstrate my practical learning and application of Generative AI throughout the project.
 ## 🎓 Learning Goals
 
 - Improve Python and programming skills.
