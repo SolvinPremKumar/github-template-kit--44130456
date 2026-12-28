@@ -239,3 +239,31 @@ The Groq API key is configured securely through the Streamlit application Secret
 ---
 
 *This project demonstrates how Large Language Models can be combined with Pandas to make sales data analysis easier, more accessible, and more reliable.*
+## Skills Learned
+
+Through this project, I developed practical skills in the following areas:
+
+### Programming and Development
+- Python programming and application development.
+- Building interactive web applications using Streamlit.
+- Working with CSV files and structured datasets.
+
+### Data Analytics
+- Data cleaning and validation using Pandas.
+- Data filtering, grouping, sorting and aggregation.
+- Performing accurate numerical calculations.
+- Analysing sales performance and generating rankings.
+
+### Artificial Intelligence
+- Integrating Large Language Models using the Groq API.
+- Writing and managing AI prompt templates.
+- Converting natural-language questions into structured JSON query plans.
+- Validating AI-generated responses before execution.
+- Using AI to generate explanations and follow-up questions.
+
+### Software Engineering
+- Debugging API and environment configuration issues.
+- Managing environment variables securely.
+- Testing application functionality.
+- Using Git and GitHub for version control.
+- Deploying applications using Streamlit Community Cloud.
